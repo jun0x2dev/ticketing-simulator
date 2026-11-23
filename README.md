@@ -119,7 +119,7 @@ k6로 부하를 거는 동안 Grafana 대시보드에서 아래 지표를 5초 �
 
 ![수정 후 대시보드](./docs/monitoring-after.png)
 
-수정 전 대시보드와 남은 병목(입장 직후 좌석 선점이 몰릴 때의 커넥션 대기)은 [트러블슈팅 기록](./docs/troubleshooting/2026-11-12-redis-only-service-exhausts-db-pool.md)에 정리했다.
+수정전 대시보드와 남은 병목(입장 직후 좌석 선점이 몰릴 때의 커넥션 대기)은 [트러블슈팅 기록](./docs/troubleshooting/2026-11-12-redis-only-service-exhausts-db-pool.md)에 정리했다.
 
 ## 기술 스택
 
