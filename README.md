@@ -271,4 +271,3 @@ monitoring        Prometheus 수집 설정, Grafana 데이터소스/대시보드
 - 사용자 인증 없음: 입장 토큰은 requestId를 아는 사람이 조회할 수 있다
 - 기본 프로필이 `local`이라 대기열 우회 API(`entries/direct`)가 열려 있다. 배포 시에는 `local`/`bench`가 아닌 프로필로 실행해야 한다
 - 통계 DLT 재집계까지 실패한 메시지는 error 로그와 DLT 원본으로 수동 처리한다. WebSocket 릴레이 실패는 대기 화면 폴링(1초)으로 대체하고 재처리하지 않는다
-
